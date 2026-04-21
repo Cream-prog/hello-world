@@ -1,0 +1,26 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/menu/menu",
+    "pages/cart/cart"
+  ],
+  "window": {
+    "navigationBarTitleText": "WeChat Ordering System"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "Home"
+      },
+      {
+        "pagePath": "pages/menu/menu",
+        "text": "Menu"
+      },
+      {
+        "pagePath": "pages/cart/cart",
+        "text": "Cart"
+      }
+    ]
+  }
+}
